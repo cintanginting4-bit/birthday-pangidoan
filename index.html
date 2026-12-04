@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Pangidoan Adventus Ambarita</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 20%,#33250c,#100d07 55%,#050505);color:#fff6d9;font-family:Georgia,serif;overflow-x:hidden}
+#fx{position:fixed;inset:0;pointer-events:none;overflow:hidden}.wrap{min-height:100vh;display:grid;place-items:center;padding:22px}
+.card{width:min(100%,470px);min-height:680px;text-align:center;position:relative;padding:42px 25px 30px;border:1px solid #b68b32;outline:1px solid #59451f;outline-offset:-9px;border-radius:18px;background:linear-gradient(160deg,#201908ed,#080807f5);box-shadow:0 0 45px #d2a43a25}
+.kicker{font: bold 10px Arial;letter-spacing:4px;color:#f3d78c;margin-top:8px}
+.rule{height:1px;width:55%;background:#bd933e;margin:16px auto 25px}
+h1{font-size:clamp(34px,9vw,49px);line-height:1.12;color:#ffe8a3;margin:0;text-shadow:0 0 7px #d4af37,0 0 24px #bd8b2d;animation:shine 2s infinite alternate}
+@keyframes shine{to{text-shadow:0 0 15px #fff1b8,0 0 34px #d4af37}}
+.sub{font: bold 10px Arial;letter-spacing:2px;margin:17px 0 22px;color:#fff9e8}
+.name{font-size:clamp(18px,5vw,23px);font-weight:bold;letter-spacing:1.5px;color:#d4af37;line-height:1.45}
+.degree{font-size:14px;font-style:italic;margin-top:7px}.stars{color:#ffe8a3;letter-spacing:9px;margin:18px 0}
+.scene{height:220px;position:relative;margin:0 auto;width:100%;max-width:360px}
+.balloon{position:absolute;width:27px;height:38px;border-radius:50%;border:1px solid #ffe8a3;animation:float 2.8s ease-in-out infinite alternate}
+.balloon:after{content:"";position:absolute;width:1px;height:48px;background:#e8ca7a;left:13px;top:36px}
+.b1{left:18px;top:35px;background:#c49a32}.b2{right:20px;top:58px;background:#e8c96b;animation-delay:.6s}.b3{left:65px;top:115px;background:#9a7629;animation-delay:1s}.b4{right:68px;top:125px;background:#f5d98c;animation-delay:.3s}
+@keyframes float{to{transform:translateY(-13px) rotate(5deg)}}
+.cake{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);width:190px;height:100px}
+.tier{position:absolute;bottom:0;left:8px;width:174px;height:54px;background:linear-gradient(#d9b65e,#895b1a);border:2px solid #f4d98b;border-radius:8px 8px 12px 12px}
+.tier:before{content:"";position:absolute;left:-2px;top:-12px;width:174px;height:23px;border-radius:50%;background:#f4da91;border:2px solid #d4af37}
+.top{position:absolute;bottom:48px;left:35px;width:120px;height:38px;background:linear-gradient(#f5dc95,#b68a32);border:2px solid #ffe8a3;border-radius:8px 8px 5px 5px}
+.candle{position:absolute;bottom:83px;width:7px;height:32px;background:#fff1c1;border:1px solid #d4af37;z-index:2}
+.candle:before{content:"";position:absolute;width:11px;height:15px;border-radius:60% 40% 60% 40%;background:#ffb000;left:-3px;top:-15px;animation:flame .3s infinite alternate}
+.c1{left:72px}.c2{left:94px}.c3{left:116px}
+@keyframes flame{to{transform:scale(.75) rotate(8deg);background:#ffe066}}
+.wish{font:12px/1.8 Arial,sans-serif;color:#fff4d6;margin:6px auto 20px;max-width:340px}
+.from{font:10px Arial;letter-spacing:3px;color:#d4af37}.sender{font-size:18px;margin-top:9px;color:#fff0c5}
+button{margin-top:22px;padding:12px 22px;border-radius:30px;border:1px solid #f0d17c;background:#bd9134;color:#120e06;font-weight:bold;cursor:pointer}
+footer{font:9px Arial;letter-spacing:2px;color:#9d8248;margin-top:20px}
+.confetti{position:absolute;top:-12px;width:6px;height:10px;animation:drop linear forwards}
+@keyframes drop{to{transform:translateY(105vh) rotate(720deg);opacity:.2}}
+.twinkle{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffe8a3;animation:blink 1.8s infinite alternate}
+@keyframes blink{to{opacity:.15;transform:scale(.4)}}
+</style></head>
+<body><div id="fx"></div><div class="wrap"><main class="card">
+<div class="kicker">A SPECIAL DAY TO CELEBRATE</div><div class="rule"></div>
+<h1>HAPPY<br>BIRTHDAY</h1><div class="sub">TO OUR RESPECTED LECTURER</div>
+<div class="name">PANGIDOAN ADVENTUS<br>AMBARITA</div><div class="degree">S.Kom., M.A.P.</div>
+<div class="stars">✦ ✦ ✦</div>
+<div class="scene"><span class="balloon b1"></span><span class="balloon b2"></span><span class="balloon b3"></span><span class="balloon b4"></span>
+<div class="cake"><div class="candle c1"></div><div class="candle c2"></div><div class="candle c3"></div><div class="top"></div><div class="tier"></div></div></div>
+<div class="kicker">WISHING YOU A BEAUTIFUL YEAR AHEAD</div>
+<p class="wish">Semoga Tuhan senantiasa memberikan kesehatan, kebahagiaan, dan umur panjang.<br>Terima kasih atas ilmu dan ketulusan Bapak dalam membimbing kami.</p>
+<div class="from">WITH RESPECT AND GRATITUDE</div><div class="sender">Cintan Kurnia Ginting</div>
+<div class="kicker" style="margin-top:8px">IK-1 2025</div>
+<button onclick="celebrate()">Klik untuk merayakan ✨</button><footer>MADE WITH BEST WISHES</footer>
+</main></div>
+<script>
+const fx=document.getElementById('fx');
+for(let i=0;i<65;i++){let s=document.createElement('i');s.className='twinkle';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*2+'s';fx.appendChild(s)}
+function celebrate(){for(let i=0;i<95;i++){let p=document.createElement('i');p.className='confetti';p.style.left=Math.random()*100+'%';p.style.background=['#ffd700','#f5d98c','#fff','#c49a32','#ffe8a3'][Math.floor(Math.random()*5)];p.style.animationDuration=(2+Math.random()*3)+'s';p.style.animationDelay=Math.random()*.7+'s';fx.appendChild(p);setTimeout(()=>p.remove(),6000)}}
+setTimeout(celebrate,500);
+</script></body></html>
